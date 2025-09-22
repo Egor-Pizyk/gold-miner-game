@@ -1,0 +1,15 @@
+[project]
+name = "goldminer"
+version = "0.1.0"
+description = "Simple console game abut gold miner"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "perlin-noise>=1.14",
+    "urwid>=3.0.3",
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.9.0",
+]
